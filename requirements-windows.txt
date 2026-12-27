@@ -1,0 +1,15 @@
+# Windows 11 (x64) runtime and packaging requirements.
+# Use onnxruntime-directml (DirectML GPU acceleration for AMD RX 9070 XT and
+# NVIDIA GPUs) instead of onnxruntime-gpu or CUDA packages.
+PySide6
+sounddevice
+yt-dlp
+imageio-ffmpeg
+audio-separator
+onnxruntime-directml
+librosa
+numpy
+soundfile
+mido
+huggingface_hub
+pyinstaller

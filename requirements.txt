@@ -1,0 +1,11 @@
+yt-dlp
+imageio-ffmpeg
+audio-separator
+onnxruntime-directml
+librosa
+numpy
+soundfile
+PySide6
+sounddevice
+mido
+huggingface_hub
